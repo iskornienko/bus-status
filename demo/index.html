@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Bus Status</title
+  ><link rel="stylesheet" href="style.css" />
+  <header><b>Bus Status</b><span id="place"></span></header>
+  <div id="heading">
+    <h1 id="number"></h1>
+    <div>
+      <h2 id="line"></h2>
+      <span id="direction"></span>
+    </div>
+  </div>
+  <section id="tools">
+    <label>Route<select id="route"></select></label>
+    <label>Board at<select id="stop"></select></label>
+    <label
+      >Leave at<input type="time" id="leave" required value="08:04"
+    /></label>
+    <label
+      >Walk (min)<input
+        id="walk"
+        required
+        type="number"
+        value="2"
+        min="0"
+        max="90"
+    /></label>
+  </section>
+  <main>
+    <figure>
+      <div id="map"></div>
+      <figcaption id="caption"></figcaption>
+    </figure>
+    <section id="board">
+      <div class="legend"><b>Expected</b><b>Schedule</b><b>From now</b></div>
+      <div id="trips"></div>
+      <output role="status"></output>
+    </section>
+  </main>
+  <details>
+    <summary>Load another route or timetable</summary>
+    <p>
+      Paste departures in JSON or try the two-route example. Each row needs
+      route, stop, scheduled (HH:MM) and delay in minutes. Add direction and
+      sequence to order the stops.
+    </p>
+    <textarea aria-label="JSON input" spellcheck="false"></textarea>
+    <div class="actions">
+      <button id="apply">Update board</button
+      ><button id="other">Try two routes</button
+      ><button id="reset">Austin example</button
+      ><button id="download">↓ Result JSON</button>
+    </div>
+  </details>
+  <footer id="origin-note">I created this repo on June 8, 2017, before I used generative AI. I gave it a quick AI-assisted cleanup for fun, without checking whether the idea is still relevant or useful. Treat it as a playground.</footer>
+  <script type="module" src="app.js"></script>
+</html>

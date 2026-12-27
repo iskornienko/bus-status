@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 500">
+<title>Austin, Texas · Route 19 southbound schematic</title>
+<desc>Selected stops between Northcross, Northwest Hills, the university and Republic Square. Historical illustration, not to scale.</desc>
+<defs>
+ <pattern id="blocks" width="32" height="21" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)"><rect width="29" height="18" fill="#dfe7ef"/></pattern>
+ <pattern id="streets" width="55" height="39" patternUnits="userSpaceOnUse" patternTransform="rotate(21)"><rect width="52" height="36" fill="#e6edf3"/></pattern>
+</defs>
+<rect width="480" height="500" fill="#f8fafc"/>
+<path fill="url(#streets)" d="M0 0H480V500H0Z"/>
+<path fill="url(#blocks)" d="M173 251L480 175V500H120Z"/>
+<g fill="#cfe4da"><path d="M0 90L74 28L101 77L88 136L45 191L0 183Z"/><path d="M0 337L104 247L148 294L110 389L48 443L0 436Z"/><path d="M248 334L339 313L357 370L266 390Z"/><path d="M307 401H338V426H307Z"/></g>
+<g fill="none" stroke="white" stroke-width="8">
+ <path d="M247 -20L222 145L123 278L154 430L114 510M407 -10L371 164L385 316L433 507"/>
+ <path d="M0 143L480 40M44 241L480 137M101 317L480 230M150 420L480 340M53 470L480 376"/>
+ <path d="M52 0L0 98M321 0L281 138L210 211L270 482"/>
+</g>
+<g fill="none" stroke="#80bddf" stroke-linecap="round"><path stroke-width="16" d="M-20 276Q70 276 46 342T112 448T243 478T405 468T510 431"/><path stroke-width="3" d="M103 0Q56 112 125 163T98 291T126 413L198 479"/></g>
+<g font-family="Arial,sans-serif" fill="#566b80" font-size="11" letter-spacing="1.2">
+ <text x="15" y="111">NW HILLS</text><text x="307" y="193">ALLANDALE</text>
+ <text x="50" y="366">WEST AUSTIN</text><text x="322" y="399">CAPITOL</text>
+ <text x="279" y="488" fill="#004a78">LADY BIRD LAKE</text>
+ <text transform="translate(403 290) rotate(76)">I-35</text><text transform="translate(143 284) rotate(79)">MOPAC</text>
+ <text x="449" y="26" text-anchor="middle">N</text><path d="M449 32L443 52L449 48L455 52Z"/>
+</g>
+<path id="route" d="M320 93L287 60H156L124 92L160 128V151L137 174V196L168 227V254L211 297H243V338L256 351V383L269 396V449" fill="none" stroke="white" stroke-width="13" stroke-linejoin="round"/>
+<path d="M320 93L287 60H156L124 92L160 128V151L137 174V196L168 227V254L211 297H243V338L256 351V383L269 396V449" fill="none" stroke="#004a97" stroke-width="7" stroke-linejoin="round"/>
+<path fill="white" d="M143 69L140 76L147 74ZM164 238L168 246L172 238ZM265 426L269 434L273 426Z"/>
+</svg>
