@@ -6,7 +6,7 @@ Find the next bus you can reach on foot. Select a stop on Austin’s Route 19 or
 
 [![The departure board updates as different stops are selected along Route 19.](preview.gif)](https://iskornienko.github.io/bus-status/)
 
-**Project history** · Ivan Kornienko built the original 2018 project before using generative AI. The current edition was cleaned up and expanded with AI assistance.
+> **Just for fun** · I created this repo on June 8, 2017, before I used generative AI. I gave it a quick AI-assisted cleanup for fun, without checking whether the idea is still relevant or useful. Treat it as a playground.
 
 At Guadalupe / 4th, leaving at 08:04 with a two-minute walk catches the delayed 08:03 departure at 08:07. Change the walk to four minutes and the first reachable bus arrives at 08:17.
 
