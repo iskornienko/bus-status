@@ -2,9 +2,11 @@
 
 Find the next bus you can reach on foot. Select a stop on Austin’s Route 19 or import a timetable for your own routes.
 
-**Project history** · Ivan Kornienko built the original 2018 project before using generative AI. The current edition was cleaned up and expanded with AI assistance.
+**[▶ Explore the Austin route map](https://iskornienko.github.io/bus-status/)** · [Still preview](preview.png)
 
-![Route 19 running in Chromium](preview.png)
+[![The departure board updates as different stops are selected along Route 19.](preview.gif)](https://iskornienko.github.io/bus-status/)
+
+**Project history** · Ivan Kornienko built the original 2018 project before using generative AI. The current edition was cleaned up and expanded with AI assistance.
 
 At Guadalupe / 4th, leaving at 08:04 with a two-minute walk catches the delayed 08:03 departure at 08:07. Change the walk to four minutes and the first reachable bus arrives at 08:17.
 
@@ -17,7 +19,7 @@ npm ci
 npm start
 ```
 
-Open [localhost on port 4173](http://127.0.0.1:4173). The static build also works at the [Pages address](https://iskornienko.github.io/bus-status/) once the deployment workflow is enabled and has run.
+Open [localhost on port 4173](http://127.0.0.1:4173).
 
 ## Use your own network
 
@@ -45,6 +47,6 @@ npx playwright install chromium
 npm test
 ```
 
-The suite builds `dist/`, checks core behavior and runs Chromium against the built application. Use `CAPTURE=1 npm test` to refresh the preview. Pull requests run verification. For deployment, choose GitHub Actions as the Pages source and run the experience workflow on the default branch.
+The suite builds `dist/`, checks core behavior and runs Chromium against the built application. Use `CAPTURE=1 npm test` to refresh the still preview. Pull requests run verification. The published demo uses the static build on `gh-pages`. To switch to automatic deployment on default-branch updates, select GitHub Actions as the Pages source and run the experience workflow.
 
 [Earlier implementation · MongoDB feed adapter and reference stops](https://github.com/iskornienko/bus-status/tree/1e47b39654a1f2437866db4e7944937f03de6799) · Original code is covered by [MIT](LICENSE). The historical screenshot is included for reference.
