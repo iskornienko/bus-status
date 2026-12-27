@@ -13,7 +13,14 @@ try {
   });
   await page.goto("http://127.0.0.1:" + port);
   await page.waitForSelector("main > *");
+  await page.click('#map [aria-label="Wood Hollow / Far West"]');
+  assert.equal(await page.inputValue("#stop"), "Wood Hollow / Far West");
   await page.click("summary");
+  await page.click("#other");
+  assert.equal(await page.locator("#route option").count(), 3);
+  assert.equal(await page.locator("#map image").count(), 0);
+  await page.selectOption("#route", { label: "72 · Airport" });
+  assert.equal(await page.textContent("#trips article:first-child b"), "08:08");
   await page.fill("textarea", "{");
   await page.click("#apply");
   assert.match(await page.textContent("output"), /Check input/);
@@ -21,7 +28,8 @@ try {
   await Promise.all([page.waitForEvent("download"), page.click("#download")]);
   await page.click("summary");
   await page.evaluate(() => window.scrollTo(0, 0));
-  if (process.env.CAPTURE) await page.screenshot({ path: "preview.png" });
+  if (process.env.CAPTURE)
+    await page.screenshot({ path: "preview.png", fullPage: true });
   await page.setViewportSize({ width: 390, height: 844 });
   assert(
     await page.evaluate(
