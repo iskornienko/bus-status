@@ -1,0 +1,62 @@
+[
+  {
+    "stop": "Guadalupe / 4th",
+    "route": "19",
+    "scheduled": "08:03",
+    "delay": 4
+  },
+  {
+    "stop": "Guadalupe / 4th",
+    "route": "19",
+    "scheduled": "08:18",
+    "delay": -1
+  },
+  {
+    "stop": "Guadalupe / 4th",
+    "route": "19",
+    "scheduled": "08:33",
+    "delay": 6
+  },
+  {
+    "stop": "Guadalupe / 4th",
+    "route": "19",
+    "scheduled": "08:48",
+    "delay": 0
+  },
+  {
+    "stop": "Guadalupe / 4th",
+    "route": "19",
+    "scheduled": "09:03",
+    "delay": 2
+  },
+  {
+    "stop": "Wood Hollow / Far West",
+    "route": "19",
+    "scheduled": "08:37",
+    "delay": 4
+  },
+  {
+    "stop": "Wood Hollow / Far West",
+    "route": "19",
+    "scheduled": "08:52",
+    "delay": -1
+  },
+  {
+    "stop": "Wood Hollow / Far West",
+    "route": "19",
+    "scheduled": "09:07",
+    "delay": 6
+  },
+  {
+    "stop": "Wood Hollow / Far West",
+    "route": "19",
+    "scheduled": "09:22",
+    "delay": 0
+  },
+  {
+    "stop": "Wood Hollow / Far West",
+    "route": "19",
+    "scheduled": "09:37",
+    "delay": 2
+  }
+]
